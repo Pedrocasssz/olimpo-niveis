@@ -1,0 +1,138 @@
+{
+ "atualizado_em": "2026-12-19T15:43:33+00:00",
+ "fontes": {
+  "BTC/binance_spot_1h": {
+   "ok": true,
+   "via": "https://data-api.binance.vision",
+   "linhas_novas": 9,
+   "ultimo_candle": 1797692400000,
+   "segundos": 0.4
+  },
+  "BTC/binance_perp_1h": {
+   "ok": true,
+   "via": "data.binance.vision (REST falhou: https://fapi.binance.com/fapi/v1/klines: HTTP 451)",
+   "linhas_novas": 4,
+   "ultimo_candle": 1797634800000,
+   "segundos": 0.5
+  },
+  "BTC/okx_spot_1h": {
+   "ok": true,
+   "via": "https://www.okx.com",
+   "linhas_novas": 9,
+   "ultimo_candle": 1797692400000,
+   "segundos": 0.2
+  },
+  "BTC/okx_perp_1h": {
+   "ok": true,
+   "via": "https://www.okx.com",
+   "linhas_novas": 9,
+   "ultimo_candle": 1797692400000,
+   "segundos": 0.1
+  },
+  "BTC/coinbase_spot_1h": {
+   "ok": true,
+   "via": "https://api.exchange.coinbase.com",
+   "linhas_novas": 9,
+   "ultimo_candle": 1797692400000,
+   "segundos": 0.4
+  },
+  "BTC/binance_perp_5m": {
+   "ok": true,
+   "via": "data.binance.vision (REST falhou: https://fapi.binance.com/fapi/v1/klines: HTTP 451)",
+   "linhas_novas": 4,
+   "ultimo_candle": 1797638100000,
+   "segundos": 0.6
+  },
+  "BTC/binance_spot_5m": {
+   "ok": true,
+   "via": "https://data-api.binance.vision",
+   "linhas_novas": 66,
+   "ultimo_candle": 1797694800000,
+   "segundos": 0.5
+  },
+  "ETH/binance_spot_1h": {
+   "ok": true,
+   "via": "https://data-api.binance.vision",
+   "linhas_novas": 9,
+   "ultimo_candle": 1797692400000,
+   "segundos": 0.4
+  },
+  "ETH/binance_perp_1h": {
+   "ok": true,
+   "via": "data.binance.vision (REST falhou: https://fapi.binance.com/fapi/v1/klines: HTTP 451)",
+   "linhas_novas": 4,
+   "ultimo_candle": 1797634800000,
+   "segundos": 0.4
+  },
+  "ETH/okx_spot_1h": {
+   "ok": true,
+   "via": "https://www.okx.com",
+   "linhas_novas": 9,
+   "ultimo_candle": 1797692400000,
+   "segundos": 0.1
+  },
+  "ETH/okx_perp_1h": {
+   "ok": true,
+   "via": "https://www.okx.com",
+   "linhas_novas": 9,
+   "ultimo_candle": 1797692400000,
+   "segundos": 0.1
+  },
+  "ETH/binance_perp_5m": {
+   "ok": true,
+   "via": "data.binance.vision (REST falhou: https://fapi.binance.com/fapi/v1/klines: HTTP 451)",
+   "linhas_novas": 4,
+   "ultimo_candle": 1797638100000,
+   "segundos": 0.4
+  },
+  "ETH/binance_spot_5m": {
+   "ok": true,
+   "via": "https://data-api.binance.vision",
+   "linhas_novas": 66,
+   "ultimo_candle": 1797694800000,
+   "segundos": 0.8
+  },
+  "SOL/binance_spot_1h": {
+   "ok": true,
+   "via": "https://data-api.binance.vision",
+   "linhas_novas": 9,
+   "ultimo_candle": 1797692400000,
+   "segundos": 0.4
+  },
+  "SOL/binance_perp_1h": {
+   "ok": true,
+   "via": "data.binance.vision (REST falhou: https://fapi.binance.com/fapi/v1/klines: HTTP 451)",
+   "linhas_novas": 4,
+   "ultimo_candle": 1797634800000,
+   "segundos": 0.3
+  },
+  "SOL/okx_spot_1h": {
+   "ok": true,
+   "via": "https://www.okx.com",
+   "linhas_novas": 9,
+   "ultimo_candle": 1797692400000,
+   "segundos": 0.1
+  },
+  "SOL/okx_perp_1h": {
+   "ok": true,
+   "via": "https://www.okx.com",
+   "linhas_novas": 9,
+   "ultimo_candle": 1797692400000,
+   "segundos": 0.1
+  },
+  "SOL/binance_perp_5m": {
+   "ok": true,
+   "via": "data.binance.vision (REST falhou: https://fapi.binance.com/fapi/v1/klines: HTTP 451)",
+   "linhas_novas": 4,
+   "ultimo_candle": 1797638100000,
+   "segundos": 0.3
+  },
+  "SOL/binance_spot_5m": {
+   "ok": true,
+   "via": "https://data-api.binance.vision",
+   "linhas_novas": 66,
+   "ultimo_candle": 1797694800000,
+   "segundos": 0.4
+  }
+ }
+}
