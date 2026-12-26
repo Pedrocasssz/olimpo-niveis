@@ -1,0 +1,1044 @@
+{
+ "gerado_em": "2026-12-26T20:27:35+00:00",
+ "graficos": [
+  {
+   "nome": "trade_BTC_1h",
+   "tipo": "trade",
+   "ativo": "BTC",
+   "titulo": "$BTC: 50.369 acima, 49.206 abaixo",
+   "descricao": "BTC, velas 1h, 4 dias, com os níveis mais próximos do preço",
+   "png": "out/graficos/trade_BTC_1h.png",
+   "compacto": "out/graficos/trade_BTC_1h.png",
+   "compacto_bytes": 35627,
+   "preco": 49421.72,
+   "niveis": [
+    {
+     "preco": 50368.8,
+     "rotulo": "Teto · semana",
+     "siglas": [
+      "wVAH"
+     ]
+    },
+    {
+     "preco": 49206.5,
+     "rotulo": "Teto · mês",
+     "siglas": [
+      "mVAH"
+     ]
+    },
+    {
+     "preco": 46397.7,
+     "rotulo": "Piso · semana (+1)",
+     "siglas": [
+      "wVAL",
+      "pwVAH"
+     ]
+    }
+   ]
+  },
+  {
+   "nome": "trade_BTC_4h",
+   "tipo": "trade",
+   "ativo": "BTC",
+   "titulo": "$BTC: 50.369 acima, 49.206 abaixo",
+   "descricao": "BTC, velas 4h, 21 dias, com os níveis mais próximos do preço",
+   "png": "out/graficos/trade_BTC_4h.png",
+   "compacto": "out/graficos/trade_BTC_4h.png",
+   "compacto_bytes": 43231,
+   "preco": 49421.72,
+   "niveis": [
+    {
+     "preco": 55490.0,
+     "rotulo": "Piso · mês passado",
+     "siglas": [
+      "pmVAL"
+     ]
+    },
+    {
+     "preco": 55071.9,
+     "rotulo": "Piso · semestre",
+     "siglas": [
+      "sVAL"
+     ]
+    },
+    {
+     "preco": 50368.8,
+     "rotulo": "Teto · semana",
+     "siglas": [
+      "wVAH"
+     ]
+    },
+    {
+     "preco": 49206.5,
+     "rotulo": "Teto · mês",
+     "siglas": [
+      "mVAH"
+     ]
+    },
+    {
+     "preco": 46397.7,
+     "rotulo": "Piso · semana (+1)",
+     "siglas": [
+      "wVAL",
+      "pwVAH"
+     ]
+    },
+    {
+     "preco": 43700.0,
+     "rotulo": "Piso · semana passada",
+     "siglas": [
+      "pwVAL"
+     ]
+    }
+   ]
+  },
+  {
+   "nome": "diario_BTC",
+   "tipo": "trade",
+   "ativo": "BTC",
+   "titulo": "$BTC: 50.369 acima, 49.206 abaixo",
+   "descricao": "BTC, velas diárias, 120 dias, com os níveis mais próximos do preço",
+   "png": "out/graficos/diario_BTC.png",
+   "compacto": "out/graficos/diario_BTC.png",
+   "compacto_bytes": 43248,
+   "preco": 49421.72,
+   "niveis": [
+    {
+     "preco": 55490.0,
+     "rotulo": "Piso · mês passado",
+     "siglas": [
+      "pmVAL"
+     ]
+    },
+    {
+     "preco": 55071.9,
+     "rotulo": "Piso · semestre",
+     "siglas": [
+      "sVAL"
+     ]
+    },
+    {
+     "preco": 50368.8,
+     "rotulo": "Teto · semana",
+     "siglas": [
+      "wVAH"
+     ]
+    },
+    {
+     "preco": 49206.5,
+     "rotulo": "Teto · mês",
+     "siglas": [
+      "mVAH"
+     ]
+    },
+    {
+     "preco": 46397.7,
+     "rotulo": "Piso · semana (+1)",
+     "siglas": [
+      "wVAL",
+      "pwVAH"
+     ]
+    },
+    {
+     "preco": 43700.0,
+     "rotulo": "Piso · semana passada",
+     "siglas": [
+      "pwVAL"
+     ]
+    }
+   ]
+  },
+  {
+   "nome": "semanal_BTC",
+   "tipo": "trade",
+   "ativo": "BTC",
+   "titulo": "$BTC: 55.072 acima, 40.848 abaixo",
+   "descricao": "BTC, velas semanais, 12 meses, com os níveis mais próximos do preço",
+   "png": "out/graficos/semanal_BTC.png",
+   "compacto": "out/graficos/semanal_BTC.png",
+   "compacto_bytes": 38365,
+   "preco": 49421.72,
+   "niveis": [
+    {
+     "preco": 65831.4,
+     "rotulo": "Teto · trimestre",
+     "siglas": [
+      "qVAH"
+     ]
+    },
+    {
+     "preco": 58782.5,
+     "rotulo": "Piso · ano",
+     "siglas": [
+      "yVAL"
+     ]
+    },
+    {
+     "preco": 55071.9,
+     "rotulo": "Piso · semestre",
+     "siglas": [
+      "sVAL"
+     ]
+    },
+    {
+     "preco": 40848.2,
+     "rotulo": "Piso · trimestre",
+     "siglas": [
+      "qVAL"
+     ]
+    }
+   ]
+  },
+  {
+   "nome": "mapa_semana_BTC",
+   "tipo": "mapa",
+   "ativo": "BTC",
+   "titulo": "$BTC está acima da faixa da semana passada: 43.700 a 46.388",
+   "descricao": "Mapa da semana de BTC: velas diárias com a faixa da semana passada e a do mês",
+   "png": "out/graficos/mapa_semana_BTC.png",
+   "compacto": "out/graficos/mapa_semana_BTC.png",
+   "compacto_bytes": 39932,
+   "preco": 49421.72,
+   "niveis": [
+    {
+     "preco": 46388.5,
+     "rotulo": "Teto · semana passada"
+    },
+    {
+     "preco": 43700.0,
+     "rotulo": "Piso · semana passada"
+    },
+    {
+     "preco": 49206.5,
+     "rotulo": "Teto · mês"
+    },
+    {
+     "preco": 42756.7,
+     "rotulo": "Piso · mês"
+    }
+   ]
+  },
+  {
+   "nome": "alavancagem_BTC",
+   "tipo": "fluxo",
+   "ativo": "BTC",
+   "titulo": "$BTC: contratos abertos -28%, preço -38% em 59 dias",
+   "descricao": "Open interest somado contra o preço de BTC, base 100",
+   "png": "out/graficos/alavancagem_BTC.png",
+   "compacto": "out/graficos/alavancagem_BTC.png",
+   "compacto_bytes": 49341,
+   "oi_usd": 8069349429.335699
+  },
+  {
+   "nome": "funding_BTC",
+   "tipo": "fluxo",
+   "ativo": "BTC",
+   "titulo": "$BTC: 12 dos últimos 45 dias com vendido pagando comprado",
+   "descricao": "Funding diário anualizado de BTC na OKX",
+   "png": "out/graficos/funding_BTC.png",
+   "compacto": "out/graficos/funding_BTC.png",
+   "compacto_bytes": 40075
+  },
+  {
+   "nome": "gex_BTC",
+   "tipo": "fluxo",
+   "ativo": "BTC",
+   "titulo": "Opções de $BTC: a maior concentração está em 52.000",
+   "descricao": "Exposição gamma das opções de BTC por strike",
+   "png": "out/graficos/gex_BTC.png",
+   "compacto": "out/graficos/gex_BTC.png",
+   "compacto_bytes": 38748,
+   "preco": 49505.4
+  },
+  {
+   "nome": "trade_ETH_1h",
+   "tipo": "trade",
+   "ativo": "ETH",
+   "titulo": "$ETH: 1.590 acima, 1.543 abaixo",
+   "descricao": "ETH, velas 1h, 4 dias, com os níveis mais próximos do preço",
+   "png": "out/graficos/trade_ETH_1h.png",
+   "compacto": "out/graficos/trade_ETH_1h.png",
+   "compacto_bytes": 37353,
+   "preco": 1577.76,
+   "niveis": [
+    {
+     "preco": 1595.57,
+     "rotulo": "Teto · semana (+1)",
+     "siglas": [
+      "wVAH",
+      "yVAL"
+     ]
+    },
+    {
+     "preco": 1589.94,
+     "rotulo": "Teto · mês",
+     "siglas": [
+      "mVAH"
+     ]
+    },
+    {
+     "preco": 1542.6,
+     "rotulo": "Piso · mês passado",
+     "siglas": [
+      "pmVAL"
+     ]
+    },
+    {
+     "preco": 1507.13,
+     "rotulo": "Teto · semana passada",
+     "siglas": [
+      "pwVAH"
+     ]
+    },
+    {
+     "preco": 1500.71,
+     "rotulo": "Piso · semana",
+     "siglas": [
+      "wVAL"
+     ]
+    }
+   ]
+  },
+  {
+   "nome": "trade_ETH_4h",
+   "tipo": "trade",
+   "ativo": "ETH",
+   "titulo": "$ETH: 1.590 acima, 1.543 abaixo",
+   "descricao": "ETH, velas 4h, 21 dias, com os níveis mais próximos do preço",
+   "png": "out/graficos/trade_ETH_4h.png",
+   "compacto": "out/graficos/trade_ETH_4h.png",
+   "compacto_bytes": 39692,
+   "preco": 1577.76,
+   "niveis": [
+    {
+     "preco": 1595.57,
+     "rotulo": "Teto · semana (+1)",
+     "siglas": [
+      "wVAH",
+      "yVAL"
+     ]
+    },
+    {
+     "preco": 1589.94,
+     "rotulo": "Teto · mês",
+     "siglas": [
+      "mVAH"
+     ]
+    },
+    {
+     "preco": 1542.6,
+     "rotulo": "Piso · mês passado",
+     "siglas": [
+      "pmVAL"
+     ]
+    },
+    {
+     "preco": 1507.13,
+     "rotulo": "Teto · semana passada",
+     "siglas": [
+      "pwVAH"
+     ]
+    },
+    {
+     "preco": 1500.71,
+     "rotulo": "Piso · semana",
+     "siglas": [
+      "wVAL"
+     ]
+    }
+   ]
+  },
+  {
+   "nome": "diario_ETH",
+   "tipo": "trade",
+   "ativo": "ETH",
+   "titulo": "$ETH: 1.590 acima, 1.543 abaixo",
+   "descricao": "ETH, velas diárias, 120 dias, com os níveis mais próximos do preço",
+   "png": "out/graficos/diario_ETH.png",
+   "compacto": "out/graficos/diario_ETH.png",
+   "compacto_bytes": 40555,
+   "preco": 1577.76,
+   "niveis": [
+    {
+     "preco": 1979.1,
+     "rotulo": "Teto · mês passado",
+     "siglas": [
+      "pmVAH"
+     ]
+    },
+    {
+     "preco": 1595.57,
+     "rotulo": "Teto · semana (+1)",
+     "siglas": [
+      "wVAH",
+      "yVAL"
+     ]
+    },
+    {
+     "preco": 1589.94,
+     "rotulo": "Teto · mês",
+     "siglas": [
+      "mVAH"
+     ]
+    },
+    {
+     "preco": 1542.6,
+     "rotulo": "Piso · mês passado",
+     "siglas": [
+      "pmVAL"
+     ]
+    },
+    {
+     "preco": 1507.13,
+     "rotulo": "Teto · semana passada",
+     "siglas": [
+      "pwVAH"
+     ]
+    },
+    {
+     "preco": 1500.71,
+     "rotulo": "Piso · semana",
+     "siglas": [
+      "wVAL"
+     ]
+    }
+   ]
+  },
+  {
+   "nome": "semanal_ETH",
+   "tipo": "trade",
+   "ativo": "ETH",
+   "titulo": "$ETH: 1.601 acima, 1.262 abaixo",
+   "descricao": "ETH, velas semanais, 12 meses, com os níveis mais próximos do preço",
+   "png": "out/graficos/semanal_ETH.png",
+   "compacto": "out/graficos/semanal_ETH.png",
+   "compacto_bytes": 38539,
+   "preco": 1577.76,
+   "niveis": [
+    {
+     "preco": 2359.1,
+     "rotulo": "Teto · semestre",
+     "siglas": [
+      "sVAH"
+     ]
+    },
+    {
+     "preco": 2205.36,
+     "rotulo": "Teto · trimestre",
+     "siglas": [
+      "qVAH"
+     ]
+    },
+    {
+     "preco": 1600.67,
+     "rotulo": "Piso · ano",
+     "siglas": [
+      "yVAL"
+     ]
+    },
+    {
+     "preco": 1261.7,
+     "rotulo": "Piso · semestre",
+     "siglas": [
+      "sVAL"
+     ]
+    },
+    {
+     "preco": 1242.54,
+     "rotulo": "Piso · trimestre",
+     "siglas": [
+      "qVAL"
+     ]
+    }
+   ]
+  },
+  {
+   "nome": "mapa_semana_ETH",
+   "tipo": "mapa",
+   "ativo": "ETH",
+   "titulo": "$ETH está acima da faixa da semana passada: 1.349 a 1.507",
+   "descricao": "Mapa da semana de ETH: velas diárias com a faixa da semana passada e a do mês",
+   "png": "out/graficos/mapa_semana_ETH.png",
+   "compacto": "out/graficos/mapa_semana_ETH.png",
+   "compacto_bytes": 38950,
+   "preco": 1577.76,
+   "niveis": [
+    {
+     "preco": 1507.13,
+     "rotulo": "Teto · semana passada"
+    },
+    {
+     "preco": 1349.37,
+     "rotulo": "Piso · semana passada"
+    },
+    {
+     "preco": 1589.94,
+     "rotulo": "Teto · mês"
+    },
+    {
+     "preco": 1412.73,
+     "rotulo": "Piso · mês"
+    }
+   ]
+  },
+  {
+   "nome": "alavancagem_ETH",
+   "tipo": "fluxo",
+   "ativo": "ETH",
+   "titulo": "$ETH: contratos abertos -23%, preço -32% em 59 dias",
+   "descricao": "Open interest somado contra o preço de ETH, base 100",
+   "png": "out/graficos/alavancagem_ETH.png",
+   "compacto": "out/graficos/alavancagem_ETH.png",
+   "compacto_bytes": 48433,
+   "oi_usd": 5652786652.57478
+  },
+  {
+   "nome": "funding_ETH",
+   "tipo": "fluxo",
+   "ativo": "ETH",
+   "titulo": "$ETH: 19 dos últimos 45 dias com vendido pagando comprado",
+   "descricao": "Funding diário anualizado de ETH na OKX",
+   "png": "out/graficos/funding_ETH.png",
+   "compacto": "out/graficos/funding_ETH.png",
+   "compacto_bytes": 39274
+  },
+  {
+   "nome": "gex_ETH",
+   "tipo": "fluxo",
+   "ativo": "ETH",
+   "titulo": "Opções de $ETH: a maior concentração está em 1.600",
+   "descricao": "Exposição gamma das opções de ETH por strike",
+   "png": "out/graficos/gex_ETH.png",
+   "compacto": "out/graficos/gex_ETH.png",
+   "compacto_bytes": 38769,
+   "preco": 1576.14
+  },
+  {
+   "nome": "trade_SOL_1h",
+   "tipo": "trade",
+   "ativo": "SOL",
+   "titulo": "$SOL: 60,57 acima, 58,38 abaixo",
+   "descricao": "SOL, velas 1h, 4 dias, com os níveis mais próximos do preço",
+   "png": "out/graficos/trade_SOL_1h.png",
+   "compacto": "out/graficos/trade_SOL_1h.png",
+   "compacto_bytes": 37109,
+   "preco": 60.21,
+   "niveis": [
+    {
+     "preco": 63.84,
+     "rotulo": "Piso · ano",
+     "siglas": [
+      "yVAL"
+     ]
+    },
+    {
+     "preco": 61.51,
+     "rotulo": "Teto · mês",
+     "siglas": [
+      "mVAH"
+     ]
+    },
+    {
+     "preco": 60.57,
+     "rotulo": "Teto · semana",
+     "siglas": [
+      "wVAH"
+     ]
+    },
+    {
+     "preco": 58.38,
+     "rotulo": "Teto · semana passada",
+     "siglas": [
+      "pwVAH"
+     ]
+    },
+    {
+     "preco": 56.86,
+     "rotulo": "Piso · semana",
+     "siglas": [
+      "wVAL"
+     ]
+    }
+   ]
+  },
+  {
+   "nome": "trade_SOL_4h",
+   "tipo": "trade",
+   "ativo": "SOL",
+   "titulo": "$SOL: 60,57 acima, 58,38 abaixo",
+   "descricao": "SOL, velas 4h, 21 dias, com os níveis mais próximos do preço",
+   "png": "out/graficos/trade_SOL_4h.png",
+   "compacto": "out/graficos/trade_SOL_4h.png",
+   "compacto_bytes": 41628,
+   "preco": 60.21,
+   "niveis": [
+    {
+     "preco": 63.84,
+     "rotulo": "Piso · ano",
+     "siglas": [
+      "yVAL"
+     ]
+    },
+    {
+     "preco": 61.51,
+     "rotulo": "Teto · mês",
+     "siglas": [
+      "mVAH"
+     ]
+    },
+    {
+     "preco": 60.57,
+     "rotulo": "Teto · semana",
+     "siglas": [
+      "wVAH"
+     ]
+    },
+    {
+     "preco": 58.38,
+     "rotulo": "Teto · semana passada",
+     "siglas": [
+      "pwVAH"
+     ]
+    },
+    {
+     "preco": 56.86,
+     "rotulo": "Piso · semana",
+     "siglas": [
+      "wVAL"
+     ]
+    },
+    {
+     "preco": 54.76,
+     "rotulo": "Piso · mês",
+     "siglas": [
+      "mVAL"
+     ]
+    }
+   ]
+  },
+  {
+   "nome": "diario_SOL",
+   "tipo": "trade",
+   "ativo": "SOL",
+   "titulo": "$SOL: 60,57 acima, 58,38 abaixo",
+   "descricao": "SOL, velas diárias, 120 dias, com os níveis mais próximos do preço",
+   "png": "out/graficos/diario_SOL.png",
+   "compacto": "out/graficos/diario_SOL.png",
+   "compacto_bytes": 40900,
+   "preco": 60.21,
+   "niveis": [
+    {
+     "preco": 63.84,
+     "rotulo": "Piso · ano",
+     "siglas": [
+      "yVAL"
+     ]
+    },
+    {
+     "preco": 61.51,
+     "rotulo": "Teto · mês",
+     "siglas": [
+      "mVAH"
+     ]
+    },
+    {
+     "preco": 60.57,
+     "rotulo": "Teto · semana",
+     "siglas": [
+      "wVAH"
+     ]
+    },
+    {
+     "preco": 58.38,
+     "rotulo": "Teto · semana passada",
+     "siglas": [
+      "pwVAH"
+     ]
+    },
+    {
+     "preco": 56.86,
+     "rotulo": "Piso · semana",
+     "siglas": [
+      "wVAL"
+     ]
+    },
+    {
+     "preco": 54.76,
+     "rotulo": "Piso · mês",
+     "siglas": [
+      "mVAL"
+     ]
+    }
+   ]
+  },
+  {
+   "nome": "semanal_SOL",
+   "tipo": "trade",
+   "ativo": "SOL",
+   "titulo": "$SOL: 63,84 acima, 53,06 abaixo",
+   "descricao": "SOL, velas semanais, 12 meses, com os níveis mais próximos do preço",
+   "png": "out/graficos/semanal_SOL.png",
+   "compacto": "out/graficos/semanal_SOL.png",
+   "compacto_bytes": 39041,
+   "preco": 60.21,
+   "niveis": [
+    {
+     "preco": 99.7,
+     "rotulo": "Teto · ano (+1)",
+     "siglas": [
+      "yVAH",
+      "sVAH"
+     ]
+    },
+    {
+     "preco": 90.24,
+     "rotulo": "Teto · trimestre",
+     "siglas": [
+      "qVAH"
+     ]
+    },
+    {
+     "preco": 63.84,
+     "rotulo": "Piso · ano",
+     "siglas": [
+      "yVAL"
+     ]
+    },
+    {
+     "preco": 53.06,
+     "rotulo": "Piso · semestre (+1)",
+     "siglas": [
+      "sVAL",
+      "qVAL"
+     ]
+    }
+   ]
+  },
+  {
+   "nome": "mapa_semana_SOL",
+   "tipo": "mapa",
+   "ativo": "SOL",
+   "titulo": "$SOL está acima da faixa da semana passada: 54,21 a 58,38",
+   "descricao": "Mapa da semana de SOL: velas diárias com a faixa da semana passada e a do mês",
+   "png": "out/graficos/mapa_semana_SOL.png",
+   "compacto": "out/graficos/mapa_semana_SOL.png",
+   "compacto_bytes": 39540,
+   "preco": 60.21,
+   "niveis": [
+    {
+     "preco": 58.38,
+     "rotulo": "Teto · semana passada"
+    },
+    {
+     "preco": 54.21,
+     "rotulo": "Piso · semana passada"
+    },
+    {
+     "preco": 61.51,
+     "rotulo": "Teto · mês"
+    },
+    {
+     "preco": 54.76,
+     "rotulo": "Piso · mês"
+    }
+   ]
+  },
+  {
+   "nome": "alavancagem_SOL",
+   "tipo": "fluxo",
+   "ativo": "SOL",
+   "titulo": "$SOL: contratos abertos -39%, preço -39% em 59 dias",
+   "descricao": "Open interest somado contra o preço de SOL, base 100",
+   "png": "out/graficos/alavancagem_SOL.png",
+   "compacto": "out/graficos/alavancagem_SOL.png",
+   "compacto_bytes": 50108,
+   "oi_usd": 786674848.7332069
+  },
+  {
+   "nome": "funding_SOL",
+   "tipo": "fluxo",
+   "ativo": "SOL",
+   "titulo": "$SOL: 15 dos últimos 45 dias com vendido pagando comprado",
+   "descricao": "Funding diário anualizado de SOL na OKX",
+   "png": "out/graficos/funding_SOL.png",
+   "compacto": "out/graficos/funding_SOL.png",
+   "compacto_bytes": 39678
+  },
+  {
+   "nome": "etf_btc",
+   "tipo": "fluxo",
+   "ativo": "BTC",
+   "titulo": "ETFs de Bitcoin: US$ 8,5 bi de saída em 40 pregões",
+   "descricao": "Fluxo líquido diário dos ETFs de BTC, 40 pregões",
+   "png": "out/graficos/etf_btc.png",
+   "compacto": "out/graficos/etf_btc.png",
+   "compacto_bytes": 37012
+  },
+  {
+   "nome": "etf_btc_acumulado",
+   "tipo": "fluxo",
+   "ativo": "BTC",
+   "titulo": "ETFs de Bitcoin estão 13,6 bi de dólares abaixo do pico de entradas",
+   "descricao": "Fluxo acumulado dos ETFs de BTC",
+   "png": "out/graficos/etf_btc_acumulado.png",
+   "compacto": "out/graficos/etf_btc_acumulado.png",
+   "compacto_bytes": 39207
+  },
+  {
+   "nome": "etf_btc_fundos",
+   "tipo": "fluxo",
+   "ativo": "BTC",
+   "titulo": "TBIT liderou as saídas: US$ 63 mi em 5 pregões",
+   "descricao": "Fluxo por fundo, ETFs de BTC, 5 pregões",
+   "png": "out/graficos/etf_btc_fundos.png",
+   "compacto": "out/graficos/etf_btc_fundos.png",
+   "compacto_bytes": 37326
+  },
+  {
+   "nome": "etf_eth",
+   "tipo": "fluxo",
+   "ativo": "ETH",
+   "titulo": "ETFs de Ether: US$ 1,9 bi de saída em 40 pregões",
+   "descricao": "Fluxo líquido diário dos ETFs de ETH, 40 pregões",
+   "png": "out/graficos/etf_eth.png",
+   "compacto": "out/graficos/etf_eth.png",
+   "compacto_bytes": 36341
+  },
+  {
+   "nome": "etf_eth_acumulado",
+   "tipo": "fluxo",
+   "ativo": "ETH",
+   "titulo": "ETFs de Ether estão 4,5 bi de dólares abaixo do pico de entradas",
+   "descricao": "Fluxo acumulado dos ETFs de ETH",
+   "png": "out/graficos/etf_eth_acumulado.png",
+   "compacto": "out/graficos/etf_eth_acumulado.png",
+   "compacto_bytes": 37721
+  },
+  {
+   "nome": "etf_eth_fundos",
+   "tipo": "fluxo",
+   "ativo": "ETH",
+   "titulo": "ETH liderou as entradas: US$ 43 mi em 5 pregões",
+   "descricao": "Fluxo por fundo, ETFs de ETH, 5 pregões",
+   "png": "out/graficos/etf_eth_fundos.png",
+   "compacto": "out/graficos/etf_eth_fundos.png",
+   "compacto_bytes": 29175
+  },
+  {
+   "nome": "stablecoins",
+   "tipo": "fluxo",
+   "ativo": null,
+   "titulo": "Stablecoins: US$ 2,4 bi a menos em 30 dias",
+   "descricao": "Oferta total de stablecoins, 180 dias",
+   "png": "out/graficos/stablecoins.png",
+   "compacto": "out/graficos/stablecoins.png",
+   "compacto_bytes": 37691
+  },
+  {
+   "nome": "stablecoins_por_emissor",
+   "tipo": "fluxo",
+   "ativo": null,
+   "titulo": "USDT foi a stablecoin que mais mudou no mês",
+   "descricao": "Variação da oferta em 30 dias das maiores stablecoins",
+   "png": "out/graficos/stablecoins_por_emissor.png",
+   "compacto": "out/graficos/stablecoins_por_emissor.png",
+   "compacto_bytes": 29569
+  },
+  {
+   "nome": "hashrate",
+   "tipo": "rede",
+   "ativo": "BTC",
+   "titulo": "Mineração de $BTC: poder da rede -19% em 30 dias",
+   "descricao": "Hashrate do Bitcoin, média de 7 dias",
+   "png": "out/graficos/hashrate.png",
+   "compacto": "out/graficos/hashrate.png",
+   "compacto_bytes": 42739
+  },
+  {
+   "nome": "medo_ganancia",
+   "tipo": "sentimento",
+   "ativo": null,
+   "titulo": "30 dos últimos 30 dias em medo extremo",
+   "descricao": "Índice de medo e ganância",
+   "png": "out/graficos/medo_ganancia.png",
+   "compacto": "out/graficos/medo_ganancia.png",
+   "compacto_bytes": 35105
+  },
+  {
+   "nome": "meses_BTC",
+   "tipo": "historico",
+   "ativo": "BTC",
+   "titulo": "$BTC em dez: -17% até agora",
+   "descricao": "Mapa de calor dos retornos mensais de BTC",
+   "png": "out/graficos/meses_BTC.png",
+   "compacto": "out/graficos/meses_BTC.png",
+   "compacto_bytes": 52318
+  },
+  {
+   "nome": "queda_do_topo_BTC",
+   "tipo": "historico",
+   "ativo": "BTC",
+   "titulo": "$BTC está 60% abaixo do maior fechamento",
+   "descricao": "Queda de BTC em relação ao topo, série longa",
+   "png": "out/graficos/queda_do_topo_BTC.png",
+   "compacto": "out/graficos/queda_do_topo_BTC.png",
+   "compacto_bytes": 72836
+  },
+  {
+   "nome": "anos_BTC",
+   "tipo": "historico",
+   "ativo": "BTC",
+   "titulo": "2026 é o 3º pior ano de $BTC desde 2018",
+   "descricao": "Retorno anual de BTC",
+   "png": "out/graficos/anos_BTC.png",
+   "compacto": "out/graficos/anos_BTC.png",
+   "compacto_bytes": 32996
+  },
+  {
+   "nome": "meses_ETH",
+   "tipo": "historico",
+   "ativo": "ETH",
+   "titulo": "$ETH em dez: -5% até agora",
+   "descricao": "Mapa de calor dos retornos mensais de ETH",
+   "png": "out/graficos/meses_ETH.png",
+   "compacto": "out/graficos/meses_ETH.png",
+   "compacto_bytes": 52454
+  },
+  {
+   "nome": "queda_do_topo_ETH",
+   "tipo": "historico",
+   "ativo": "ETH",
+   "titulo": "$ETH está 67% abaixo do maior fechamento",
+   "descricao": "Queda de ETH em relação ao topo, série longa",
+   "png": "out/graficos/queda_do_topo_ETH.png",
+   "compacto": "out/graficos/queda_do_topo_ETH.png",
+   "compacto_bytes": 69125
+  },
+  {
+   "nome": "anos_ETH",
+   "tipo": "historico",
+   "ativo": "ETH",
+   "titulo": "2026 é o 3º pior ano de $ETH desde 2018",
+   "descricao": "Retorno anual de ETH",
+   "png": "out/graficos/anos_ETH.png",
+   "compacto": "out/graficos/anos_ETH.png",
+   "compacto_bytes": 31068
+  },
+  {
+   "nome": "meses_SOL",
+   "tipo": "historico",
+   "ativo": "SOL",
+   "titulo": "$SOL em dez: -17% até agora",
+   "descricao": "Mapa de calor dos retornos mensais de SOL",
+   "png": "out/graficos/meses_SOL.png",
+   "compacto": "out/graficos/meses_SOL.png",
+   "compacto_bytes": 46763
+  },
+  {
+   "nome": "queda_do_topo_SOL",
+   "tipo": "historico",
+   "ativo": "SOL",
+   "titulo": "$SOL está 77% abaixo do maior fechamento",
+   "descricao": "Queda de SOL em relação ao topo, série longa",
+   "png": "out/graficos/queda_do_topo_SOL.png",
+   "compacto": "out/graficos/queda_do_topo_SOL.png",
+   "compacto_bytes": 68588
+  },
+  {
+   "nome": "anos_SOL",
+   "tipo": "historico",
+   "ativo": "SOL",
+   "titulo": "2026 é o 2º pior ano de $SOL desde 2021",
+   "descricao": "Retorno anual de SOL",
+   "png": "out/graficos/anos_SOL.png",
+   "compacto": "out/graficos/anos_SOL.png",
+   "compacto_bytes": 27123
+  },
+  {
+   "nome": "comparativo_90d",
+   "tipo": "historico",
+   "ativo": null,
+   "titulo": "$ETH caiu menos: -41% em 90 dias, contra -51% de $SOL",
+   "descricao": "BTC, ETH e SOL em base 100, 90 dias",
+   "png": "out/graficos/comparativo_90d.png",
+   "compacto": "out/graficos/comparativo_90d.png",
+   "compacto_bytes": 51911
+  },
+  {
+   "nome": "comparativo_365d",
+   "tipo": "historico",
+   "ativo": null,
+   "titulo": "$BTC caiu menos: -43% em 12 meses, contra -51% de $SOL",
+   "descricao": "BTC, ETH e SOL em base 100, 12 meses",
+   "png": "out/graficos/comparativo_365d.png",
+   "compacto": "out/graficos/comparativo_365d.png",
+   "compacto_bytes": 69889
+  },
+  {
+   "nome": "vwap_mensal_BTC",
+   "tipo": "vwap",
+   "ativo": "BTC",
+   "titulo": "$BTC está 2,8% acima do preço médio do mês",
+   "descricao": "BTC contra a VWAP do mês",
+   "png": "out/graficos/vwap_mensal_BTC.png",
+   "compacto": "out/graficos/vwap_mensal_BTC.png",
+   "compacto_bytes": 51217,
+   "vwap": 48089.69074794778
+  },
+  {
+   "nome": "vwap_trimestral_BTC",
+   "tipo": "vwap",
+   "ativo": "BTC",
+   "titulo": "$BTC está 19,0% abaixo do preço médio do trimestre",
+   "descricao": "BTC contra a VWAP do trimestre",
+   "png": "out/graficos/vwap_trimestral_BTC.png",
+   "compacto": "out/graficos/vwap_trimestral_BTC.png",
+   "compacto_bytes": 48216,
+   "vwap": 61001.72073504341
+  },
+  {
+   "nome": "vwap_mensal_ETH",
+   "tipo": "vwap",
+   "ativo": "ETH",
+   "titulo": "$ETH está 6,0% acima do preço médio do mês",
+   "descricao": "ETH contra a VWAP do mês",
+   "png": "out/graficos/vwap_mensal_ETH.png",
+   "compacto": "out/graficos/vwap_mensal_ETH.png",
+   "compacto_bytes": 55246,
+   "vwap": 1488.0563375500233
+  },
+  {
+   "nome": "vwap_trimestral_ETH",
+   "tipo": "vwap",
+   "ativo": "ETH",
+   "titulo": "$ETH está 15,9% abaixo do preço médio do trimestre",
+   "descricao": "ETH contra a VWAP do trimestre",
+   "png": "out/graficos/vwap_trimestral_ETH.png",
+   "compacto": "out/graficos/vwap_trimestral_ETH.png",
+   "compacto_bytes": 48320,
+   "vwap": 1877.1613169405023
+  },
+  {
+   "nome": "vwap_mensal_SOL",
+   "tipo": "vwap",
+   "ativo": "SOL",
+   "titulo": "$SOL está 0,3% abaixo do preço médio do mês",
+   "descricao": "SOL contra a VWAP do mês",
+   "png": "out/graficos/vwap_mensal_SOL.png",
+   "compacto": "out/graficos/vwap_mensal_SOL.png",
+   "compacto_bytes": 54492,
+   "vwap": 60.375235294169364
+  },
+  {
+   "nome": "vwap_trimestral_SOL",
+   "tipo": "vwap",
+   "ativo": "SOL",
+   "titulo": "$SOL está 23,7% abaixo do preço médio do trimestre",
+   "descricao": "SOL contra a VWAP do trimestre",
+   "png": "out/graficos/vwap_trimestral_SOL.png",
+   "compacto": "out/graficos/vwap_trimestral_SOL.png",
+   "compacto_bytes": 49370,
+   "vwap": 78.9549369777981
+  }
+ ]
+}
